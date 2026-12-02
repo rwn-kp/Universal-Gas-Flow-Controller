@@ -24,6 +24,8 @@ Then:
 
 *Help → Quick guide and safety notes* inside the program explains the rest.
 
+**[Try the live demo](https://rwn-kp.github.io/Universal-Gas-Flow-Controller/demo/)**: runs in your browser, no installation.
+
 ## Supported equipment
 
 Xinnovis **MFC-E** and **S300 / S300D** mass flow controllers, connected over USB with the Xinnovis PSC converters. Tested on real hardware on 14 October 2026 (see [TEST_RESULTS_HARDWARE.md](TEST_RESULTS_HARDWARE.md)).
